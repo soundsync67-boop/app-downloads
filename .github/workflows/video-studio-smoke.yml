@@ -5,7 +5,7 @@ on:
       tag:
         description: Release candidate tag
         required: true
-        default: video-studio-windows-v1.0.5
+        default: video-studio-windows-v1.0.6
 permissions:
   contents: read
 jobs:
